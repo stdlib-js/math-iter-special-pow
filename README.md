@@ -33,7 +33,7 @@ limitations under the License.
 
 [![NPM version][npm-image]][npm-url] [![Build Status][test-image]][test-url] [![Coverage Status][coverage-image]][coverage-url] <!-- [![dependencies][dependencies-image]][dependencies-url] -->
 
-> Create an [iterator][mdn-iterator-protocol] which iteratively evaluates the [exponential function][@stdlib/math/base/special/pow].
+> Create an [iterator][mdn-iterator-protocol] which iteratively evaluates the [power function][@stdlib/math/base/special/pow] (i.e., `base` raised to the power `exponent`).
 
 <!-- Section to include introductory text. Make sure to keep an empty line after the intro `section` element and another before the `/section` close. -->
 
@@ -75,7 +75,7 @@ var iterPow = require( '@stdlib/math-iter-special-pow' );
 
 #### iterPow( base, exponent )
 
-Returns an [iterator][mdn-iterator-protocol] which iteratively evaluates the [exponential function][@stdlib/math/base/special/pow].
+Returns an [iterator][mdn-iterator-protocol] which iteratively evaluates the [power function][@stdlib/math/base/special/pow] (i.e., `base` raised to the power `exponent`).
 
 ```javascript
 var array2iterator = require( '@stdlib/array-to-iterator' );
